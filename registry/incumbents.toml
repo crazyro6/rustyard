@@ -2596,3 +2596,20 @@ name = "Calibre"
 aliases = ["calibre e-book management", "Calibre E-book viewer"]
 commands = ["calibre", "ebook-viewer"]
 apps = ["Calibre", "calibre"]
+
+[[incumbent]]
+id = "rocket-league-tracker"
+name = "Rocket League Tracker"
+maker = "Tracker Network"
+aliases = ["RL Tracker"]
+apps = ["Rocket League Tracker"]
+
+[[incumbent]]
+id = "omnistats"
+name = "OmniStats"
+apps = ["OmniStats"]
+
+[[incumbent]]
+id = "bakkesmod"
+name = "BakkesMod"
+apps = ["BakkesMod"]
